@@ -1,7 +1,7 @@
 {
- "v": "1.27",
- "n": "Склад у «Моє лобі» підставляється сам із матчу або останньої гри",
+ "v": "1.28",
+ "n": "Команда з карток у лобі, нагороди матчу, запуск демки в грі, меню на моментах",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "666d5a1f119a87abd4b2c64f4eafb12ad9453cd86c76b3dfbcb66f9ad110be3c",
- "size": 19244032
+ "sha256": "a89411b41bdaa748a4ef560e4c4436da16adf73436d967b067690dc522cf354e",
+ "size": 19286016
 }
