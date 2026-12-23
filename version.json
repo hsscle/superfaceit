@@ -1,7 +1,7 @@
 {
- "v": "1.37",
- "n": "Паті, запрошення й матч підтягуються самі, навіть якщо ти граєш через іншу програму",
+ "v": "1.38",
+ "n": "Виправлено порожню сторінку під час вибору карт",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "6c8fd054ecf5c774dc2e852ed82063df49b9454b5b3bc80030c701f52608b7e1",
- "size": 19396608
+ "sha256": "3184fbb16b4d082fc6826663c0d9cfb53b677be1fc8e155a8565410e2cb14b9c",
+ "size": 19398656
 }
