@@ -1,7 +1,7 @@
 {
- "v": "1.26",
- "n": "Перевірка більше не каже, що ключа немає, коли програму дав друг",
+ "v": "1.27",
+ "n": "Склад у «Моє лобі» підставляється сам із матчу або останньої гри",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "64e20b172c236ac5ff527746b94efed56537f8b0fe7bcb82315de57e45e0dc2a",
- "size": 19241984
+ "sha256": "666d5a1f119a87abd4b2c64f4eafb12ad9453cd86c76b3dfbcb66f9ad110be3c",
+ "size": 19244032
 }
