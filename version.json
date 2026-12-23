@@ -1,7 +1,7 @@
 {
- "v": "1.38",
- "n": "Виправлено порожню сторінку під час вибору карт",
+ "v": "1.39",
+ "n": "Запис більше не чіпає твої бінди, а ті, що злетіли, повертає",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "3184fbb16b4d082fc6826663c0d9cfb53b677be1fc8e155a8565410e2cb14b9c",
- "size": 19398656
+ "sha256": "28c978bae90d4897330e25ee9c1de9ce4d99198c1a595d7dfa0c2f18f2ece84d",
+ "size": 19409408
 }
