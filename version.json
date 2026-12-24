@@ -1,7 +1,7 @@
 {
- "v": "2.0",
- "n": "Дуелі й запрошення в лобі прямо в програмі, хто з друзів у мережі, новий вигляд",
+ "v": "2.1",
+ "n": "Моменти без ривків: запис рівно 60 кадрів, показ грає напряму, програма легша",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "ca2485252854cbead33b5b60a9f13f51c5a93ef656151d2c7f3658e90f1f6b95",
- "size": 19561472
+ "sha256": "6bdc41ec437acd8888d6a5ce3ef2f23a4d8f6e7f6ddefd42a5428b6e5b08bc07",
+ "size": 19572224
 }
