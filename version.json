@@ -1,7 +1,7 @@
 {
- "v": "3.0",
- "n": "3D-макети карт, Землі, Рейд тижня, Помста й підсумок після матчу",
+ "v": "3.1",
+ "n": "3D-макети карт, щит у 3D, Землі, Рейд тижня й підсумок після матчу",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "6f93c047da3fc30f08c1071126e8def09c1270757fb7c0f472ff3fac22cd89c7",
- "size": 24586752
+ "sha256": "307c32506009ad769a05e64f7ad13b0f4944e993cd3e817b58c2a09278bd416f",
+ "size": 24610816
 }
