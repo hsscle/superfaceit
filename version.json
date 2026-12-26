@@ -1,7 +1,7 @@
 {
- "v": "3.32",
- "n": "запис без КС, повтор кожного моменту прямо у вікні програми, перезарядка й падіння",
+ "v": "3.33",
+ "n": "запис без КС у папку з українською назвою",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "38686d129d86becbfc3bfc5ba8881bf61dc5b86e8d1bc925514c44057660e6c9",
- "size": 25454080
+ "sha256": "8a8d8f95aac8b445056652e65b26ed764725f4b18894f5a8b442f1165baea9f2",
+ "size": 25455104
 }
