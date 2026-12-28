@@ -1,7 +1,7 @@
 {
- "v": "3.41",
- "n": "пік карт просто в програмі: кімната Faceit ліворуч, твої карти й бани праворуч",
+ "v": "3.42",
+ "n": "справжня кімната матчу з нашими цифрами всередині, рейтинг такий самий, як на Faceit",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "df71a407fa68c0de275741e32274289e62eb87535771d972847d50c9cdad0804",
- "size": 25584640
+ "sha256": "7c1e69d3de35e1124881cd7df91a05318c0ce6ee1f4e49712cf9a10eef925bb9",
+ "size": 25599488
 }
