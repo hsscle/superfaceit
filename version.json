@@ -1,7 +1,7 @@
 {
- "v": "3.43",
- "n": "матч знайдено: зверху стає лише Superfaceit, інші вікна лишаються на місці",
+ "v": "3.44",
+ "n": "K/D однаковий у лобі й у профілі: всі кіли поділені на всі смерті",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "61b865651a185fc168e6076fd3e8f69cbe05350feea4df46e8eb72a178d21621",
- "size": 25599488
+ "sha256": "5ed307728a0f2428a9e103d1dfe5eae26ab6e76cfafa0b49b3b53ecfce8de51b",
+ "size": 25601024
 }
