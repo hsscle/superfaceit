@@ -1,7 +1,7 @@
 {
- "v": "3.53",
- "n": "ачівки рахуються з офіційних чисел Faceit за весь час",
+ "v": "3.54",
+ "n": "мувіки перероблено повністю, картка завжди поруч із вибором",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "45b977c7bb571f535c6bc1804598e0560e0cde61c820acce5f8f98d1a4b291de",
- "size": 25814528
+ "sha256": "021f76f78d5e5157295e21ed3d311a77147714f268829255829efabe9cb18e15",
+ "size": 25834496
 }
