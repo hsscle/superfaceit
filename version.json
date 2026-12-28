@@ -1,7 +1,7 @@
 {
- "v": "3.44",
- "n": "K/D однаковий у лобі й у профілі: всі кіли поділені на всі смерті",
+ "v": "3.45",
+ "n": "хайлайт у профілі грає з переходами, меню з трьома крапками працює, цифри за весь час усюди однакові",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "5ed307728a0f2428a9e103d1dfe5eae26ab6e76cfafa0b49b3b53ecfce8de51b",
- "size": 25601024
+ "sha256": "eb32ec929d89e30192ee7a4f5b78056e2d1e0faf85b8217ca935fb63d74dab56",
+ "size": 25617920
 }
