@@ -1,7 +1,7 @@
 {
- "v": "3.52",
- "n": "мувіки: кіли матчу під твій трек, з камерами й сповільненням; ачівка за K/D",
+ "v": "3.53",
+ "n": "ачівки рахуються з офіційних чисел Faceit за весь час",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "c9c0d87d4794716a0841a798d98657b37adc11232b5084d0a99f508f9abf8a63",
- "size": 25786368
+ "sha256": "45b977c7bb571f535c6bc1804598e0560e0cde61c820acce5f8f98d1a4b291de",
+ "size": 25814528
 }
