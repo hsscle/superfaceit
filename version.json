@@ -1,7 +1,7 @@
 {
- "v": "3.42",
- "n": "справжня кімната матчу з нашими цифрами всередині, рейтинг такий самий, як на Faceit",
+ "v": "3.43",
+ "n": "матч знайдено: зверху стає лише Superfaceit, інші вікна лишаються на місці",
  "url": "https://raw.githubusercontent.com/hsscle/superfaceit/main/Superfaceit.exe",
- "sha256": "7c1e69d3de35e1124881cd7df91a05318c0ce6ee1f4e49712cf9a10eef925bb9",
+ "sha256": "61b865651a185fc168e6076fd3e8f69cbe05350feea4df46e8eb72a178d21621",
  "size": 25599488
 }
