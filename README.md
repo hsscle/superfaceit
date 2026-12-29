@@ -4,4 +4,6 @@
 
 Програвач повторів sfplay.exe побудовано на відкритому рушії ValveResourceFormat (ліцензія MIT): https://github.com/ValveResourceFormat/ValveResourceFormat
 
+Фотоскани поверхонь scans.zip: Poly Haven, ліцензія CC0 (https://polyhaven.com).
+
 Неофіційна програма, з Faceit і Valve не пов'язана.
